@@ -1,0 +1,413 @@
+-- Merging decision tree log ---
+manifest
+ADDED from D:\PayPocket_Firebase_Gradle_Fixed\PayPocket_Android_Studio_Project\PayPocket\app\src\main\AndroidManifest.xml:1:1-16:12
+INJECTED from D:\PayPocket_Firebase_Gradle_Fixed\PayPocket_Android_Studio_Project\PayPocket\app\src\main\AndroidManifest.xml:1:1-16:12
+INJECTED from D:\PayPocket_Firebase_Gradle_Fixed\PayPocket_Android_Studio_Project\PayPocket\app\src\main\AndroidManifest.xml:1:1-16:12
+INJECTED from D:\PayPocket_Firebase_Gradle_Fixed\PayPocket_Android_Studio_Project\PayPocket\app\src\main\AndroidManifest.xml:1:1-16:12
+MERGED from [com.google.firebase:firebase-auth:24.0.1] C:\Users\USER\.gradle\caches\8.9\transforms\20bb9e6011638d7ae135b3ff8d5fc90d\transformed\firebase-auth-24.0.1\AndroidManifest.xml:17:1-75:12
+MERGED from [com.google.firebase:firebase-firestore:26.0.2] C:\Users\USER\.gradle\caches\8.9\transforms\b6cf324254f21053e58eeca5ea9858d7\transformed\firebase-firestore-26.0.2\AndroidManifest.xml:2:1-26:12
+MERGED from [com.google.firebase:firebase-auth-interop:20.0.0] C:\Users\USER\.gradle\caches\8.9\transforms\6f24e49aec52571a0b5be2086da8725e\transformed\firebase-auth-interop-20.0.0\AndroidManifest.xml:2:1-10:12
+MERGED from [com.google.firebase:firebase-common:22.0.1] C:\Users\USER\.gradle\caches\8.9\transforms\e982497b8cfef3c059371f67dc925f85\transformed\firebase-common-22.0.1\AndroidManifest.xml:15:1-41:12
+MERGED from [androidx.browser:browser:1.4.0] C:\Users\USER\.gradle\caches\8.9\transforms\86f24e2f650a8b486a8f11bd0f00ed49\transformed\browser-1.4.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.credentials:credentials:1.2.0-rc01] C:\Users\USER\.gradle\caches\8.9\transforms\4cd9162b6cc23dde4fdf2b180f38b654\transformed\credentials-1.2.0-rc01\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\USER\.gradle\caches\8.9\transforms\f6c5a11ce7f2c1492c55f44ce10fc360\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:17:1-44:12
+MERGED from [com.google.android.gms:play-services-auth:20.7.0] C:\Users\USER\.gradle\caches\8.9\transforms\6be1dd79274aa4e61140954ca4cd8a30\transformed\play-services-auth-20.7.0\AndroidManifest.xml:17:1-40:12
+MERGED from [com.google.android.gms:play-services-auth-api-phone:18.0.2] C:\Users\USER\.gradle\caches\8.9\transforms\dd27635c2aa4ac8e35f824f4e6bd7644\transformed\play-services-auth-api-phone-18.0.2\AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.android.recaptcha:recaptcha:18.6.1] C:\Users\USER\.gradle\caches\8.9\transforms\0f2ffb36ab6f572f9ac50d3194b8b775\transformed\recaptcha-18.6.1\AndroidManifest.xml:2:1-11:12
+MERGED from [com.google.android.play:integrity:1.3.0] C:\Users\USER\.gradle\caches\8.9\transforms\91c0e2d7388d4e04f9c0d5bc03501bef\transformed\integrity-1.3.0\AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.firebase:firebase-appcheck-interop:17.0.0] C:\Users\USER\.gradle\caches\8.9\transforms\4da34e98984ca98c8c201f4f0a11c974\transformed\firebase-appcheck-interop-17.0.0\AndroidManifest.xml:15:1-25:12
+MERGED from [com.google.firebase:firebase-database-collection:18.0.1] C:\Users\USER\.gradle\caches\8.9\transforms\73c43968c1b605387376f24c513635a9\transformed\firebase-database-collection-18.0.1\AndroidManifest.xml:2:1-9:12
+MERGED from [com.google.android.gms:play-services-fido:20.1.0] C:\Users\USER\.gradle\caches\8.9\transforms\4a1de4c36520fc1862742821f8834372\transformed\play-services-fido-20.1.0\AndroidManifest.xml:2:1-10:12
+MERGED from [com.google.android.gms:play-services-auth-base:18.0.4] C:\Users\USER\.gradle\caches\8.9\transforms\ed8ce96f6c47574a42d4f9765047ce84\transformed\play-services-auth-base-18.0.4\AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.android.gms:play-services-base:18.1.0] C:\Users\USER\.gradle\caches\8.9\transforms\8eb20125b3466b5fb6054e49a5235e0b\transformed\play-services-base-18.1.0\AndroidManifest.xml:16:1-24:12
+MERGED from [androidx.datastore:datastore-core-android:1.1.7] C:\Users\USER\.gradle\caches\8.9\transforms\6a9b1361ba3bc503be9167cc2f8dfa0a\transformed\datastore-core-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.datastore:datastore-preferences-core-android:1.1.7] C:\Users\USER\.gradle\caches\8.9\transforms\3a3164607d482531262a49f048c15b53\transformed\datastore-preferences-core-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.datastore:datastore-android:1.1.7] C:\Users\USER\.gradle\caches\8.9\transforms\3e45fc49796b622128654b61608e7ef7\transformed\datastore-release\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.datastore:datastore-preferences-android:1.1.7] C:\Users\USER\.gradle\caches\8.9\transforms\fe24b87db3a552cf1ba86a0b2655d9e0\transformed\datastore-preferences-release\AndroidManifest.xml:17:1-22:12
+MERGED from [com.google.android.gms:play-services-tasks:18.2.0] C:\Users\USER\.gradle\caches\8.9\transforms\46c88bf444685c70627915a29572b792\transformed\play-services-tasks-18.2.0\AndroidManifest.xml:2:1-5:12
+MERGED from [com.google.android.gms:play-services-basement:18.8.0] C:\Users\USER\.gradle\caches\8.9\transforms\052bc7b274bdf3b7057db8c38f7d58ed\transformed\play-services-basement-18.8.0\AndroidManifest.xml:16:1-26:12
+MERGED from [androidx.fragment:fragment:1.1.0] C:\Users\USER\.gradle\caches\8.9\transforms\866b921e1b665c8536f476f5cf1636d3\transformed\fragment-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\USER\.gradle\caches\8.9\transforms\ec4acab75ebe76a62cfe0ab861fec98f\transformed\viewpager-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\USER\.gradle\caches\8.9\transforms\75ecb103de2b0c342b15626d41bc1a60\transformed\loader-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.activity:activity:1.0.0] C:\Users\USER\.gradle\caches\8.9\transforms\b5659e4bcfaf7ca9ad33ca67afd80680\transformed\activity-1.0.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.customview:customview:1.0.0] C:\Users\USER\.gradle\caches\8.9\transforms\fbe953329d32108611080befebeef100\transformed\customview-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.core:core:1.2.0] C:\Users\USER\.gradle\caches\8.9\transforms\de5e6fc0d7675efa6ea2ea62d6a72a01\transformed\core-1.2.0\AndroidManifest.xml:17:1-26:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.0] C:\Users\USER\.gradle\caches\8.9\transforms\85f0b712141971ca65f9de19a7de8505\transformed\versionedparcelable-1.1.0\AndroidManifest.xml:17:1-27:12
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] C:\Users\USER\.gradle\caches\8.9\transforms\2da5b678ef5507289da70426a638cd8e\transformed\localbroadcastmanager-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [com.google.firebase:firebase-components:19.0.0] C:\Users\USER\.gradle\caches\8.9\transforms\c47de39d2dbf408d373b1c7aec8d74fd\transformed\firebase-components-19.0.0\AndroidManifest.xml:15:1-20:12
+MERGED from [com.google.android.libraries.identity.googleid:googleid:1.1.0] C:\Users\USER\.gradle\caches\8.9\transforms\ecc3f5ec3ad5686273acbbdb43a46cd7\transformed\googleid-1.1.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\USER\.gradle\caches\8.9\transforms\d439eca8f9b20960a4365d4e1edb1567\transformed\interpolator-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.1.0] C:\Users\USER\.gradle\caches\8.9\transforms\8b5e45c3efbbd4d16d5695f42a457367\transformed\lifecycle-viewmodel-2.1.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.1.0] C:\Users\USER\.gradle\caches\8.9\transforms\8fe9762c6394a0e08e39cbdd2bbf5b0c\transformed\lifecycle-runtime-2.1.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.savedstate:savedstate:1.0.0] C:\Users\USER\.gradle\caches\8.9\transforms\8afbb669f6b1ab06cc7f88e723c9996d\transformed\savedstate-1.0.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.0.0] C:\Users\USER\.gradle\caches\8.9\transforms\cf13646e66327574c2f26395f044b121\transformed\lifecycle-livedata-2.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.0.0] C:\Users\USER\.gradle\caches\8.9\transforms\e306bedbb60500f77d5f98466aa5de36\transformed\lifecycle-livedata-core-2.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.arch.core:core-runtime:2.0.0] C:\Users\USER\.gradle\caches\8.9\transforms\f7d8b767afc6ec197ba1cca4ec8088ea\transformed\core-runtime-2.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [com.google.firebase:protolite-well-known-types:18.0.1] C:\Users\USER\.gradle\caches\8.9\transforms\d9656e24db21b28b040a5929d15e930c\transformed\protolite-well-known-types-18.0.1\AndroidManifest.xml:2:1-7:12
+MERGED from [io.grpc:grpc-android:1.62.2] C:\Users\USER\.gradle\caches\8.9\transforms\7f69f8d37e3e55ee3e038041876bf67e\transformed\grpc-android-1.62.2\AndroidManifest.xml:2:1-9:12
+MERGED from [com.google.android.play:core-common:2.0.3] C:\Users\USER\.gradle\caches\8.9\transforms\719b02b52c08f5bc4a9859291515093a\transformed\core-common-2.0.3\AndroidManifest.xml:2:1-21:12
+	package
+		INJECTED from D:\PayPocket_Firebase_Gradle_Fixed\PayPocket_Android_Studio_Project\PayPocket\app\src\main\AndroidManifest.xml
+	android:versionName
+		INJECTED from D:\PayPocket_Firebase_Gradle_Fixed\PayPocket_Android_Studio_Project\PayPocket\app\src\main\AndroidManifest.xml
+	android:versionCode
+		INJECTED from D:\PayPocket_Firebase_Gradle_Fixed\PayPocket_Android_Studio_Project\PayPocket\app\src\main\AndroidManifest.xml
+	xmlns:android
+		ADDED from D:\PayPocket_Firebase_Gradle_Fixed\PayPocket_Android_Studio_Project\PayPocket\app\src\main\AndroidManifest.xml:1:11-69
+uses-permission#android.permission.INTERNET
+ADDED from D:\PayPocket_Firebase_Gradle_Fixed\PayPocket_Android_Studio_Project\PayPocket\app\src\main\AndroidManifest.xml:2:5-67
+MERGED from [com.google.firebase:firebase-auth:24.0.1] C:\Users\USER\.gradle\caches\8.9\transforms\20bb9e6011638d7ae135b3ff8d5fc90d\transformed\firebase-auth-24.0.1\AndroidManifest.xml:25:5-67
+MERGED from [com.google.firebase:firebase-auth:24.0.1] C:\Users\USER\.gradle\caches\8.9\transforms\20bb9e6011638d7ae135b3ff8d5fc90d\transformed\firebase-auth-24.0.1\AndroidManifest.xml:25:5-67
+MERGED from [com.google.firebase:firebase-firestore:26.0.2] C:\Users\USER\.gradle\caches\8.9\transforms\b6cf324254f21053e58eeca5ea9858d7\transformed\firebase-firestore-26.0.2\AndroidManifest.xml:11:5-67
+MERGED from [com.google.firebase:firebase-firestore:26.0.2] C:\Users\USER\.gradle\caches\8.9\transforms\b6cf324254f21053e58eeca5ea9858d7\transformed\firebase-firestore-26.0.2\AndroidManifest.xml:11:5-67
+MERGED from [com.google.android.recaptcha:recaptcha:18.6.1] C:\Users\USER\.gradle\caches\8.9\transforms\0f2ffb36ab6f572f9ac50d3194b8b775\transformed\recaptcha-18.6.1\AndroidManifest.xml:7:5-67
+MERGED from [com.google.android.recaptcha:recaptcha:18.6.1] C:\Users\USER\.gradle\caches\8.9\transforms\0f2ffb36ab6f572f9ac50d3194b8b775\transformed\recaptcha-18.6.1\AndroidManifest.xml:7:5-67
+	android:name
+		ADDED from D:\PayPocket_Firebase_Gradle_Fixed\PayPocket_Android_Studio_Project\PayPocket\app\src\main\AndroidManifest.xml:2:22-64
+application
+ADDED from D:\PayPocket_Firebase_Gradle_Fixed\PayPocket_Android_Studio_Project\PayPocket\app\src\main\AndroidManifest.xml:3:5-15:19
+INJECTED from D:\PayPocket_Firebase_Gradle_Fixed\PayPocket_Android_Studio_Project\PayPocket\app\src\main\AndroidManifest.xml:3:5-15:19
+MERGED from [com.google.firebase:firebase-auth:24.0.1] C:\Users\USER\.gradle\caches\8.9\transforms\20bb9e6011638d7ae135b3ff8d5fc90d\transformed\firebase-auth-24.0.1\AndroidManifest.xml:28:5-73:19
+MERGED from [com.google.firebase:firebase-auth:24.0.1] C:\Users\USER\.gradle\caches\8.9\transforms\20bb9e6011638d7ae135b3ff8d5fc90d\transformed\firebase-auth-24.0.1\AndroidManifest.xml:28:5-73:19
+MERGED from [com.google.firebase:firebase-firestore:26.0.2] C:\Users\USER\.gradle\caches\8.9\transforms\b6cf324254f21053e58eeca5ea9858d7\transformed\firebase-firestore-26.0.2\AndroidManifest.xml:13:5-24:19
+MERGED from [com.google.firebase:firebase-firestore:26.0.2] C:\Users\USER\.gradle\caches\8.9\transforms\b6cf324254f21053e58eeca5ea9858d7\transformed\firebase-firestore-26.0.2\AndroidManifest.xml:13:5-24:19
+MERGED from [com.google.firebase:firebase-auth-interop:20.0.0] C:\Users\USER\.gradle\caches\8.9\transforms\6f24e49aec52571a0b5be2086da8725e\transformed\firebase-auth-interop-20.0.0\AndroidManifest.xml:7:5-8:19
+MERGED from [com.google.firebase:firebase-auth-interop:20.0.0] C:\Users\USER\.gradle\caches\8.9\transforms\6f24e49aec52571a0b5be2086da8725e\transformed\firebase-auth-interop-20.0.0\AndroidManifest.xml:7:5-8:19
+MERGED from [com.google.firebase:firebase-common:22.0.1] C:\Users\USER\.gradle\caches\8.9\transforms\e982497b8cfef3c059371f67dc925f85\transformed\firebase-common-22.0.1\AndroidManifest.xml:22:5-39:19
+MERGED from [com.google.firebase:firebase-common:22.0.1] C:\Users\USER\.gradle\caches\8.9\transforms\e982497b8cfef3c059371f67dc925f85\transformed\firebase-common-22.0.1\AndroidManifest.xml:22:5-39:19
+MERGED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\USER\.gradle\caches\8.9\transforms\f6c5a11ce7f2c1492c55f44ce10fc360\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:23:5-42:19
+MERGED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\USER\.gradle\caches\8.9\transforms\f6c5a11ce7f2c1492c55f44ce10fc360\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:23:5-42:19
+MERGED from [com.google.android.gms:play-services-auth:20.7.0] C:\Users\USER\.gradle\caches\8.9\transforms\6be1dd79274aa4e61140954ca4cd8a30\transformed\play-services-auth-20.7.0\AndroidManifest.xml:22:5-38:19
+MERGED from [com.google.android.gms:play-services-auth:20.7.0] C:\Users\USER\.gradle\caches\8.9\transforms\6be1dd79274aa4e61140954ca4cd8a30\transformed\play-services-auth-20.7.0\AndroidManifest.xml:22:5-38:19
+MERGED from [com.google.android.play:integrity:1.3.0] C:\Users\USER\.gradle\caches\8.9\transforms\91c0e2d7388d4e04f9c0d5bc03501bef\transformed\integrity-1.3.0\AndroidManifest.xml:5:5-6:19
+MERGED from [com.google.android.play:integrity:1.3.0] C:\Users\USER\.gradle\caches\8.9\transforms\91c0e2d7388d4e04f9c0d5bc03501bef\transformed\integrity-1.3.0\AndroidManifest.xml:5:5-6:19
+MERGED from [com.google.firebase:firebase-appcheck-interop:17.0.0] C:\Users\USER\.gradle\caches\8.9\transforms\4da34e98984ca98c8c201f4f0a11c974\transformed\firebase-appcheck-interop-17.0.0\AndroidManifest.xml:23:5-20
+MERGED from [com.google.firebase:firebase-appcheck-interop:17.0.0] C:\Users\USER\.gradle\caches\8.9\transforms\4da34e98984ca98c8c201f4f0a11c974\transformed\firebase-appcheck-interop-17.0.0\AndroidManifest.xml:23:5-20
+MERGED from [com.google.android.gms:play-services-fido:20.1.0] C:\Users\USER\.gradle\caches\8.9\transforms\4a1de4c36520fc1862742821f8834372\transformed\play-services-fido-20.1.0\AndroidManifest.xml:7:5-8:19
+MERGED from [com.google.android.gms:play-services-fido:20.1.0] C:\Users\USER\.gradle\caches\8.9\transforms\4a1de4c36520fc1862742821f8834372\transformed\play-services-fido-20.1.0\AndroidManifest.xml:7:5-8:19
+MERGED from [com.google.android.gms:play-services-base:18.1.0] C:\Users\USER\.gradle\caches\8.9\transforms\8eb20125b3466b5fb6054e49a5235e0b\transformed\play-services-base-18.1.0\AndroidManifest.xml:19:5-23:19
+MERGED from [com.google.android.gms:play-services-base:18.1.0] C:\Users\USER\.gradle\caches\8.9\transforms\8eb20125b3466b5fb6054e49a5235e0b\transformed\play-services-base-18.1.0\AndroidManifest.xml:19:5-23:19
+MERGED from [com.google.android.gms:play-services-tasks:18.2.0] C:\Users\USER\.gradle\caches\8.9\transforms\46c88bf444685c70627915a29572b792\transformed\play-services-tasks-18.2.0\AndroidManifest.xml:4:5-20
+MERGED from [com.google.android.gms:play-services-tasks:18.2.0] C:\Users\USER\.gradle\caches\8.9\transforms\46c88bf444685c70627915a29572b792\transformed\play-services-tasks-18.2.0\AndroidManifest.xml:4:5-20
+MERGED from [com.google.android.gms:play-services-basement:18.8.0] C:\Users\USER\.gradle\caches\8.9\transforms\052bc7b274bdf3b7057db8c38f7d58ed\transformed\play-services-basement-18.8.0\AndroidManifest.xml:20:5-24:19
+MERGED from [com.google.android.gms:play-services-basement:18.8.0] C:\Users\USER\.gradle\caches\8.9\transforms\052bc7b274bdf3b7057db8c38f7d58ed\transformed\play-services-basement-18.8.0\AndroidManifest.xml:20:5-24:19
+MERGED from [androidx.core:core:1.2.0] C:\Users\USER\.gradle\caches\8.9\transforms\de5e6fc0d7675efa6ea2ea62d6a72a01\transformed\core-1.2.0\AndroidManifest.xml:24:5-89
+MERGED from [androidx.core:core:1.2.0] C:\Users\USER\.gradle\caches\8.9\transforms\de5e6fc0d7675efa6ea2ea62d6a72a01\transformed\core-1.2.0\AndroidManifest.xml:24:5-89
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.0] C:\Users\USER\.gradle\caches\8.9\transforms\85f0b712141971ca65f9de19a7de8505\transformed\versionedparcelable-1.1.0\AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.0] C:\Users\USER\.gradle\caches\8.9\transforms\85f0b712141971ca65f9de19a7de8505\transformed\versionedparcelable-1.1.0\AndroidManifest.xml:24:5-25:19
+MERGED from [com.google.android.play:core-common:2.0.3] C:\Users\USER\.gradle\caches\8.9\transforms\719b02b52c08f5bc4a9859291515093a\transformed\core-common-2.0.3\AndroidManifest.xml:11:5-19:19
+MERGED from [com.google.android.play:core-common:2.0.3] C:\Users\USER\.gradle\caches\8.9\transforms\719b02b52c08f5bc4a9859291515093a\transformed\core-common-2.0.3\AndroidManifest.xml:11:5-19:19
+	android:extractNativeLibs
+		INJECTED from D:\PayPocket_Firebase_Gradle_Fixed\PayPocket_Android_Studio_Project\PayPocket\app\src\main\AndroidManifest.xml
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.2.0] C:\Users\USER\.gradle\caches\8.9\transforms\de5e6fc0d7675efa6ea2ea62d6a72a01\transformed\core-1.2.0\AndroidManifest.xml:24:18-86
+	android:supportsRtl
+		ADDED from D:\PayPocket_Firebase_Gradle_Fixed\PayPocket_Android_Studio_Project\PayPocket\app\src\main\AndroidManifest.xml:7:9-35
+	android:label
+		ADDED from D:\PayPocket_Firebase_Gradle_Fixed\PayPocket_Android_Studio_Project\PayPocket\app\src\main\AndroidManifest.xml:5:9-34
+	android:allowBackup
+		ADDED from D:\PayPocket_Firebase_Gradle_Fixed\PayPocket_Android_Studio_Project\PayPocket\app\src\main\AndroidManifest.xml:4:9-35
+	android:theme
+		ADDED from D:\PayPocket_Firebase_Gradle_Fixed\PayPocket_Android_Studio_Project\PayPocket\app\src\main\AndroidManifest.xml:6:9-40
+activity#com.example.paypocket.MainActivity
+ADDED from D:\PayPocket_Firebase_Gradle_Fixed\PayPocket_Android_Studio_Project\PayPocket\app\src\main\AndroidManifest.xml:8:9-75
+	android:exported
+		ADDED from D:\PayPocket_Firebase_Gradle_Fixed\PayPocket_Android_Studio_Project\PayPocket\app\src\main\AndroidManifest.xml:8:48-72
+	android:name
+		ADDED from D:\PayPocket_Firebase_Gradle_Fixed\PayPocket_Android_Studio_Project\PayPocket\app\src\main\AndroidManifest.xml:8:19-47
+activity#com.example.paypocket.AuthActivity
+ADDED from D:\PayPocket_Firebase_Gradle_Fixed\PayPocket_Android_Studio_Project\PayPocket\app\src\main\AndroidManifest.xml:9:9-14:20
+	android:exported
+		ADDED from D:\PayPocket_Firebase_Gradle_Fixed\PayPocket_Android_Studio_Project\PayPocket\app\src\main\AndroidManifest.xml:9:48-71
+	android:name
+		ADDED from D:\PayPocket_Firebase_Gradle_Fixed\PayPocket_Android_Studio_Project\PayPocket\app\src\main\AndroidManifest.xml:9:19-47
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from D:\PayPocket_Firebase_Gradle_Fixed\PayPocket_Android_Studio_Project\PayPocket\app\src\main\AndroidManifest.xml:10:13-13:29
+action#android.intent.action.MAIN
+ADDED from D:\PayPocket_Firebase_Gradle_Fixed\PayPocket_Android_Studio_Project\PayPocket\app\src\main\AndroidManifest.xml:11:17-69
+	android:name
+		ADDED from D:\PayPocket_Firebase_Gradle_Fixed\PayPocket_Android_Studio_Project\PayPocket\app\src\main\AndroidManifest.xml:11:25-66
+category#android.intent.category.LAUNCHER
+ADDED from D:\PayPocket_Firebase_Gradle_Fixed\PayPocket_Android_Studio_Project\PayPocket\app\src\main\AndroidManifest.xml:12:17-77
+	android:name
+		ADDED from D:\PayPocket_Firebase_Gradle_Fixed\PayPocket_Android_Studio_Project\PayPocket\app\src\main\AndroidManifest.xml:12:27-74
+uses-sdk
+INJECTED from D:\PayPocket_Firebase_Gradle_Fixed\PayPocket_Android_Studio_Project\PayPocket\app\src\main\AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from D:\PayPocket_Firebase_Gradle_Fixed\PayPocket_Android_Studio_Project\PayPocket\app\src\main\AndroidManifest.xml
+INJECTED from D:\PayPocket_Firebase_Gradle_Fixed\PayPocket_Android_Studio_Project\PayPocket\app\src\main\AndroidManifest.xml
+MERGED from [com.google.firebase:firebase-auth:24.0.1] C:\Users\USER\.gradle\caches\8.9\transforms\20bb9e6011638d7ae135b3ff8d5fc90d\transformed\firebase-auth-24.0.1\AndroidManifest.xml:21:5-23:151
+MERGED from [com.google.firebase:firebase-auth:24.0.1] C:\Users\USER\.gradle\caches\8.9\transforms\20bb9e6011638d7ae135b3ff8d5fc90d\transformed\firebase-auth-24.0.1\AndroidManifest.xml:21:5-23:151
+MERGED from [com.google.firebase:firebase-firestore:26.0.2] C:\Users\USER\.gradle\caches\8.9\transforms\b6cf324254f21053e58eeca5ea9858d7\transformed\firebase-firestore-26.0.2\AndroidManifest.xml:6:5-44
+MERGED from [com.google.firebase:firebase-firestore:26.0.2] C:\Users\USER\.gradle\caches\8.9\transforms\b6cf324254f21053e58eeca5ea9858d7\transformed\firebase-firestore-26.0.2\AndroidManifest.xml:6:5-44
+MERGED from [com.google.firebase:firebase-auth-interop:20.0.0] C:\Users\USER\.gradle\caches\8.9\transforms\6f24e49aec52571a0b5be2086da8725e\transformed\firebase-auth-interop-20.0.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-auth-interop:20.0.0] C:\Users\USER\.gradle\caches\8.9\transforms\6f24e49aec52571a0b5be2086da8725e\transformed\firebase-auth-interop-20.0.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-common:22.0.1] C:\Users\USER\.gradle\caches\8.9\transforms\e982497b8cfef3c059371f67dc925f85\transformed\firebase-common-22.0.1\AndroidManifest.xml:19:5-44
+MERGED from [com.google.firebase:firebase-common:22.0.1] C:\Users\USER\.gradle\caches\8.9\transforms\e982497b8cfef3c059371f67dc925f85\transformed\firebase-common-22.0.1\AndroidManifest.xml:19:5-44
+MERGED from [androidx.browser:browser:1.4.0] C:\Users\USER\.gradle\caches\8.9\transforms\86f24e2f650a8b486a8f11bd0f00ed49\transformed\browser-1.4.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.browser:browser:1.4.0] C:\Users\USER\.gradle\caches\8.9\transforms\86f24e2f650a8b486a8f11bd0f00ed49\transformed\browser-1.4.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.credentials:credentials:1.2.0-rc01] C:\Users\USER\.gradle\caches\8.9\transforms\4cd9162b6cc23dde4fdf2b180f38b654\transformed\credentials-1.2.0-rc01\AndroidManifest.xml:5:5-44
+MERGED from [androidx.credentials:credentials:1.2.0-rc01] C:\Users\USER\.gradle\caches\8.9\transforms\4cd9162b6cc23dde4fdf2b180f38b654\transformed\credentials-1.2.0-rc01\AndroidManifest.xml:5:5-44
+MERGED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\USER\.gradle\caches\8.9\transforms\f6c5a11ce7f2c1492c55f44ce10fc360\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:21:5-44
+MERGED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\USER\.gradle\caches\8.9\transforms\f6c5a11ce7f2c1492c55f44ce10fc360\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:21:5-44
+MERGED from [com.google.android.gms:play-services-auth:20.7.0] C:\Users\USER\.gradle\caches\8.9\transforms\6be1dd79274aa4e61140954ca4cd8a30\transformed\play-services-auth-20.7.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-auth:20.7.0] C:\Users\USER\.gradle\caches\8.9\transforms\6be1dd79274aa4e61140954ca4cd8a30\transformed\play-services-auth-20.7.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-auth-api-phone:18.0.2] C:\Users\USER\.gradle\caches\8.9\transforms\dd27635c2aa4ac8e35f824f4e6bd7644\transformed\play-services-auth-api-phone-18.0.2\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-auth-api-phone:18.0.2] C:\Users\USER\.gradle\caches\8.9\transforms\dd27635c2aa4ac8e35f824f4e6bd7644\transformed\play-services-auth-api-phone-18.0.2\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.recaptcha:recaptcha:18.6.1] C:\Users\USER\.gradle\caches\8.9\transforms\0f2ffb36ab6f572f9ac50d3194b8b775\transformed\recaptcha-18.6.1\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.recaptcha:recaptcha:18.6.1] C:\Users\USER\.gradle\caches\8.9\transforms\0f2ffb36ab6f572f9ac50d3194b8b775\transformed\recaptcha-18.6.1\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.play:integrity:1.3.0] C:\Users\USER\.gradle\caches\8.9\transforms\91c0e2d7388d4e04f9c0d5bc03501bef\transformed\integrity-1.3.0\AndroidManifest.xml:4:5-44
+MERGED from [com.google.android.play:integrity:1.3.0] C:\Users\USER\.gradle\caches\8.9\transforms\91c0e2d7388d4e04f9c0d5bc03501bef\transformed\integrity-1.3.0\AndroidManifest.xml:4:5-44
+MERGED from [com.google.firebase:firebase-appcheck-interop:17.0.0] C:\Users\USER\.gradle\caches\8.9\transforms\4da34e98984ca98c8c201f4f0a11c974\transformed\firebase-appcheck-interop-17.0.0\AndroidManifest.xml:18:5-20:41
+MERGED from [com.google.firebase:firebase-appcheck-interop:17.0.0] C:\Users\USER\.gradle\caches\8.9\transforms\4da34e98984ca98c8c201f4f0a11c974\transformed\firebase-appcheck-interop-17.0.0\AndroidManifest.xml:18:5-20:41
+MERGED from [com.google.firebase:firebase-database-collection:18.0.1] C:\Users\USER\.gradle\caches\8.9\transforms\73c43968c1b605387376f24c513635a9\transformed\firebase-database-collection-18.0.1\AndroidManifest.xml:5:5-7:41
+MERGED from [com.google.firebase:firebase-database-collection:18.0.1] C:\Users\USER\.gradle\caches\8.9\transforms\73c43968c1b605387376f24c513635a9\transformed\firebase-database-collection-18.0.1\AndroidManifest.xml:5:5-7:41
+MERGED from [com.google.android.gms:play-services-fido:20.1.0] C:\Users\USER\.gradle\caches\8.9\transforms\4a1de4c36520fc1862742821f8834372\transformed\play-services-fido-20.1.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-fido:20.1.0] C:\Users\USER\.gradle\caches\8.9\transforms\4a1de4c36520fc1862742821f8834372\transformed\play-services-fido-20.1.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-auth-base:18.0.4] C:\Users\USER\.gradle\caches\8.9\transforms\ed8ce96f6c47574a42d4f9765047ce84\transformed\play-services-auth-base-18.0.4\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-auth-base:18.0.4] C:\Users\USER\.gradle\caches\8.9\transforms\ed8ce96f6c47574a42d4f9765047ce84\transformed\play-services-auth-base-18.0.4\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-base:18.1.0] C:\Users\USER\.gradle\caches\8.9\transforms\8eb20125b3466b5fb6054e49a5235e0b\transformed\play-services-base-18.1.0\AndroidManifest.xml:18:5-43
+MERGED from [com.google.android.gms:play-services-base:18.1.0] C:\Users\USER\.gradle\caches\8.9\transforms\8eb20125b3466b5fb6054e49a5235e0b\transformed\play-services-base-18.1.0\AndroidManifest.xml:18:5-43
+MERGED from [androidx.datastore:datastore-core-android:1.1.7] C:\Users\USER\.gradle\caches\8.9\transforms\6a9b1361ba3bc503be9167cc2f8dfa0a\transformed\datastore-core-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.datastore:datastore-core-android:1.1.7] C:\Users\USER\.gradle\caches\8.9\transforms\6a9b1361ba3bc503be9167cc2f8dfa0a\transformed\datastore-core-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.datastore:datastore-preferences-core-android:1.1.7] C:\Users\USER\.gradle\caches\8.9\transforms\3a3164607d482531262a49f048c15b53\transformed\datastore-preferences-core-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.datastore:datastore-preferences-core-android:1.1.7] C:\Users\USER\.gradle\caches\8.9\transforms\3a3164607d482531262a49f048c15b53\transformed\datastore-preferences-core-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.datastore:datastore-android:1.1.7] C:\Users\USER\.gradle\caches\8.9\transforms\3e45fc49796b622128654b61608e7ef7\transformed\datastore-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.datastore:datastore-android:1.1.7] C:\Users\USER\.gradle\caches\8.9\transforms\3e45fc49796b622128654b61608e7ef7\transformed\datastore-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.datastore:datastore-preferences-android:1.1.7] C:\Users\USER\.gradle\caches\8.9\transforms\fe24b87db3a552cf1ba86a0b2655d9e0\transformed\datastore-preferences-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.datastore:datastore-preferences-android:1.1.7] C:\Users\USER\.gradle\caches\8.9\transforms\fe24b87db3a552cf1ba86a0b2655d9e0\transformed\datastore-preferences-release\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-tasks:18.2.0] C:\Users\USER\.gradle\caches\8.9\transforms\46c88bf444685c70627915a29572b792\transformed\play-services-tasks-18.2.0\AndroidManifest.xml:3:5-44
+MERGED from [com.google.android.gms:play-services-tasks:18.2.0] C:\Users\USER\.gradle\caches\8.9\transforms\46c88bf444685c70627915a29572b792\transformed\play-services-tasks-18.2.0\AndroidManifest.xml:3:5-44
+MERGED from [com.google.android.gms:play-services-basement:18.8.0] C:\Users\USER\.gradle\caches\8.9\transforms\052bc7b274bdf3b7057db8c38f7d58ed\transformed\play-services-basement-18.8.0\AndroidManifest.xml:18:5-43
+MERGED from [com.google.android.gms:play-services-basement:18.8.0] C:\Users\USER\.gradle\caches\8.9\transforms\052bc7b274bdf3b7057db8c38f7d58ed\transformed\play-services-basement-18.8.0\AndroidManifest.xml:18:5-43
+MERGED from [androidx.fragment:fragment:1.1.0] C:\Users\USER\.gradle\caches\8.9\transforms\866b921e1b665c8536f476f5cf1636d3\transformed\fragment-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.fragment:fragment:1.1.0] C:\Users\USER\.gradle\caches\8.9\transforms\866b921e1b665c8536f476f5cf1636d3\transformed\fragment-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\USER\.gradle\caches\8.9\transforms\ec4acab75ebe76a62cfe0ab861fec98f\transformed\viewpager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\USER\.gradle\caches\8.9\transforms\ec4acab75ebe76a62cfe0ab861fec98f\transformed\viewpager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\USER\.gradle\caches\8.9\transforms\75ecb103de2b0c342b15626d41bc1a60\transformed\loader-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\USER\.gradle\caches\8.9\transforms\75ecb103de2b0c342b15626d41bc1a60\transformed\loader-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.0.0] C:\Users\USER\.gradle\caches\8.9\transforms\b5659e4bcfaf7ca9ad33ca67afd80680\transformed\activity-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.activity:activity:1.0.0] C:\Users\USER\.gradle\caches\8.9\transforms\b5659e4bcfaf7ca9ad33ca67afd80680\transformed\activity-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.customview:customview:1.0.0] C:\Users\USER\.gradle\caches\8.9\transforms\fbe953329d32108611080befebeef100\transformed\customview-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview:1.0.0] C:\Users\USER\.gradle\caches\8.9\transforms\fbe953329d32108611080befebeef100\transformed\customview-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.2.0] C:\Users\USER\.gradle\caches\8.9\transforms\de5e6fc0d7675efa6ea2ea62d6a72a01\transformed\core-1.2.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.core:core:1.2.0] C:\Users\USER\.gradle\caches\8.9\transforms\de5e6fc0d7675efa6ea2ea62d6a72a01\transformed\core-1.2.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.0] C:\Users\USER\.gradle\caches\8.9\transforms\85f0b712141971ca65f9de19a7de8505\transformed\versionedparcelable-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.0] C:\Users\USER\.gradle\caches\8.9\transforms\85f0b712141971ca65f9de19a7de8505\transformed\versionedparcelable-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] C:\Users\USER\.gradle\caches\8.9\transforms\2da5b678ef5507289da70426a638cd8e\transformed\localbroadcastmanager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] C:\Users\USER\.gradle\caches\8.9\transforms\2da5b678ef5507289da70426a638cd8e\transformed\localbroadcastmanager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.firebase:firebase-components:19.0.0] C:\Users\USER\.gradle\caches\8.9\transforms\c47de39d2dbf408d373b1c7aec8d74fd\transformed\firebase-components-19.0.0\AndroidManifest.xml:18:5-44
+MERGED from [com.google.firebase:firebase-components:19.0.0] C:\Users\USER\.gradle\caches\8.9\transforms\c47de39d2dbf408d373b1c7aec8d74fd\transformed\firebase-components-19.0.0\AndroidManifest.xml:18:5-44
+MERGED from [com.google.android.libraries.identity.googleid:googleid:1.1.0] C:\Users\USER\.gradle\caches\8.9\transforms\ecc3f5ec3ad5686273acbbdb43a46cd7\transformed\googleid-1.1.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.libraries.identity.googleid:googleid:1.1.0] C:\Users\USER\.gradle\caches\8.9\transforms\ecc3f5ec3ad5686273acbbdb43a46cd7\transformed\googleid-1.1.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\USER\.gradle\caches\8.9\transforms\d439eca8f9b20960a4365d4e1edb1567\transformed\interpolator-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\USER\.gradle\caches\8.9\transforms\d439eca8f9b20960a4365d4e1edb1567\transformed\interpolator-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.1.0] C:\Users\USER\.gradle\caches\8.9\transforms\8b5e45c3efbbd4d16d5695f42a457367\transformed\lifecycle-viewmodel-2.1.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.1.0] C:\Users\USER\.gradle\caches\8.9\transforms\8b5e45c3efbbd4d16d5695f42a457367\transformed\lifecycle-viewmodel-2.1.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.1.0] C:\Users\USER\.gradle\caches\8.9\transforms\8fe9762c6394a0e08e39cbdd2bbf5b0c\transformed\lifecycle-runtime-2.1.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.1.0] C:\Users\USER\.gradle\caches\8.9\transforms\8fe9762c6394a0e08e39cbdd2bbf5b0c\transformed\lifecycle-runtime-2.1.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.0.0] C:\Users\USER\.gradle\caches\8.9\transforms\8afbb669f6b1ab06cc7f88e723c9996d\transformed\savedstate-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.savedstate:savedstate:1.0.0] C:\Users\USER\.gradle\caches\8.9\transforms\8afbb669f6b1ab06cc7f88e723c9996d\transformed\savedstate-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.0.0] C:\Users\USER\.gradle\caches\8.9\transforms\cf13646e66327574c2f26395f044b121\transformed\lifecycle-livedata-2.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.0.0] C:\Users\USER\.gradle\caches\8.9\transforms\cf13646e66327574c2f26395f044b121\transformed\lifecycle-livedata-2.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.0.0] C:\Users\USER\.gradle\caches\8.9\transforms\e306bedbb60500f77d5f98466aa5de36\transformed\lifecycle-livedata-core-2.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.0.0] C:\Users\USER\.gradle\caches\8.9\transforms\e306bedbb60500f77d5f98466aa5de36\transformed\lifecycle-livedata-core-2.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.0.0] C:\Users\USER\.gradle\caches\8.9\transforms\f7d8b767afc6ec197ba1cca4ec8088ea\transformed\core-runtime-2.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.0.0] C:\Users\USER\.gradle\caches\8.9\transforms\f7d8b767afc6ec197ba1cca4ec8088ea\transformed\core-runtime-2.0.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.firebase:protolite-well-known-types:18.0.1] C:\Users\USER\.gradle\caches\8.9\transforms\d9656e24db21b28b040a5929d15e930c\transformed\protolite-well-known-types-18.0.1\AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:protolite-well-known-types:18.0.1] C:\Users\USER\.gradle\caches\8.9\transforms\d9656e24db21b28b040a5929d15e930c\transformed\protolite-well-known-types-18.0.1\AndroidManifest.xml:5:5-44
+MERGED from [io.grpc:grpc-android:1.62.2] C:\Users\USER\.gradle\caches\8.9\transforms\7f69f8d37e3e55ee3e038041876bf67e\transformed\grpc-android-1.62.2\AndroidManifest.xml:5:5-44
+MERGED from [io.grpc:grpc-android:1.62.2] C:\Users\USER\.gradle\caches\8.9\transforms\7f69f8d37e3e55ee3e038041876bf67e\transformed\grpc-android-1.62.2\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.play:core-common:2.0.3] C:\Users\USER\.gradle\caches\8.9\transforms\719b02b52c08f5bc4a9859291515093a\transformed\core-common-2.0.3\AndroidManifest.xml:7:5-9:41
+MERGED from [com.google.android.play:core-common:2.0.3] C:\Users\USER\.gradle\caches\8.9\transforms\719b02b52c08f5bc4a9859291515093a\transformed\core-common-2.0.3\AndroidManifest.xml:7:5-9:41
+	tools:overrideLibrary
+		ADDED from [com.google.firebase:firebase-auth:24.0.1] C:\Users\USER\.gradle\caches\8.9\transforms\20bb9e6011638d7ae135b3ff8d5fc90d\transformed\firebase-auth-24.0.1\AndroidManifest.xml:23:9-148
+	android:targetSdkVersion
+		INJECTED from D:\PayPocket_Firebase_Gradle_Fixed\PayPocket_Android_Studio_Project\PayPocket\app\src\main\AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from D:\PayPocket_Firebase_Gradle_Fixed\PayPocket_Android_Studio_Project\PayPocket\app\src\main\AndroidManifest.xml
+uses-permission#android.permission.ACCESS_NETWORK_STATE
+ADDED from [com.google.firebase:firebase-auth:24.0.1] C:\Users\USER\.gradle\caches\8.9\transforms\20bb9e6011638d7ae135b3ff8d5fc90d\transformed\firebase-auth-24.0.1\AndroidManifest.xml:26:5-79
+MERGED from [com.google.firebase:firebase-firestore:26.0.2] C:\Users\USER\.gradle\caches\8.9\transforms\b6cf324254f21053e58eeca5ea9858d7\transformed\firebase-firestore-26.0.2\AndroidManifest.xml:10:5-79
+MERGED from [com.google.firebase:firebase-firestore:26.0.2] C:\Users\USER\.gradle\caches\8.9\transforms\b6cf324254f21053e58eeca5ea9858d7\transformed\firebase-firestore-26.0.2\AndroidManifest.xml:10:5-79
+MERGED from [com.google.android.recaptcha:recaptcha:18.6.1] C:\Users\USER\.gradle\caches\8.9\transforms\0f2ffb36ab6f572f9ac50d3194b8b775\transformed\recaptcha-18.6.1\AndroidManifest.xml:8:5-79
+MERGED from [com.google.android.recaptcha:recaptcha:18.6.1] C:\Users\USER\.gradle\caches\8.9\transforms\0f2ffb36ab6f572f9ac50d3194b8b775\transformed\recaptcha-18.6.1\AndroidManifest.xml:8:5-79
+MERGED from [io.grpc:grpc-android:1.62.2] C:\Users\USER\.gradle\caches\8.9\transforms\7f69f8d37e3e55ee3e038041876bf67e\transformed\grpc-android-1.62.2\AndroidManifest.xml:7:5-79
+MERGED from [io.grpc:grpc-android:1.62.2] C:\Users\USER\.gradle\caches\8.9\transforms\7f69f8d37e3e55ee3e038041876bf67e\transformed\grpc-android-1.62.2\AndroidManifest.xml:7:5-79
+	android:name
+		ADDED from [com.google.firebase:firebase-auth:24.0.1] C:\Users\USER\.gradle\caches\8.9\transforms\20bb9e6011638d7ae135b3ff8d5fc90d\transformed\firebase-auth-24.0.1\AndroidManifest.xml:26:22-76
+activity#com.google.firebase.auth.internal.GenericIdpActivity
+ADDED from [com.google.firebase:firebase-auth:24.0.1] C:\Users\USER\.gradle\caches\8.9\transforms\20bb9e6011638d7ae135b3ff8d5fc90d\transformed\firebase-auth-24.0.1\AndroidManifest.xml:29:9-46:20
+	android:excludeFromRecents
+		ADDED from [com.google.firebase:firebase-auth:24.0.1] C:\Users\USER\.gradle\caches\8.9\transforms\20bb9e6011638d7ae135b3ff8d5fc90d\transformed\firebase-auth-24.0.1\AndroidManifest.xml:31:13-46
+	android:launchMode
+		ADDED from [com.google.firebase:firebase-auth:24.0.1] C:\Users\USER\.gradle\caches\8.9\transforms\20bb9e6011638d7ae135b3ff8d5fc90d\transformed\firebase-auth-24.0.1\AndroidManifest.xml:33:13-44
+	android:exported
+		ADDED from [com.google.firebase:firebase-auth:24.0.1] C:\Users\USER\.gradle\caches\8.9\transforms\20bb9e6011638d7ae135b3ff8d5fc90d\transformed\firebase-auth-24.0.1\AndroidManifest.xml:32:13-36
+	android:theme
+		ADDED from [com.google.firebase:firebase-auth:24.0.1] C:\Users\USER\.gradle\caches\8.9\transforms\20bb9e6011638d7ae135b3ff8d5fc90d\transformed\firebase-auth-24.0.1\AndroidManifest.xml:34:13-72
+	android:name
+		ADDED from [com.google.firebase:firebase-auth:24.0.1] C:\Users\USER\.gradle\caches\8.9\transforms\20bb9e6011638d7ae135b3ff8d5fc90d\transformed\firebase-auth-24.0.1\AndroidManifest.xml:30:13-80
+intent-filter#action:name:android.intent.action.VIEW+category:name:android.intent.category.BROWSABLE+category:name:android.intent.category.DEFAULT+data:host:firebase.auth+data:path:/+data:scheme:genericidp
+ADDED from [com.google.firebase:firebase-auth:24.0.1] C:\Users\USER\.gradle\caches\8.9\transforms\20bb9e6011638d7ae135b3ff8d5fc90d\transformed\firebase-auth-24.0.1\AndroidManifest.xml:35:13-45:29
+action#android.intent.action.VIEW
+ADDED from [com.google.firebase:firebase-auth:24.0.1] C:\Users\USER\.gradle\caches\8.9\transforms\20bb9e6011638d7ae135b3ff8d5fc90d\transformed\firebase-auth-24.0.1\AndroidManifest.xml:36:17-69
+	android:name
+		ADDED from [com.google.firebase:firebase-auth:24.0.1] C:\Users\USER\.gradle\caches\8.9\transforms\20bb9e6011638d7ae135b3ff8d5fc90d\transformed\firebase-auth-24.0.1\AndroidManifest.xml:36:25-66
+category#android.intent.category.DEFAULT
+ADDED from [com.google.firebase:firebase-auth:24.0.1] C:\Users\USER\.gradle\caches\8.9\transforms\20bb9e6011638d7ae135b3ff8d5fc90d\transformed\firebase-auth-24.0.1\AndroidManifest.xml:38:17-76
+	android:name
+		ADDED from [com.google.firebase:firebase-auth:24.0.1] C:\Users\USER\.gradle\caches\8.9\transforms\20bb9e6011638d7ae135b3ff8d5fc90d\transformed\firebase-auth-24.0.1\AndroidManifest.xml:38:27-73
+category#android.intent.category.BROWSABLE
+ADDED from [com.google.firebase:firebase-auth:24.0.1] C:\Users\USER\.gradle\caches\8.9\transforms\20bb9e6011638d7ae135b3ff8d5fc90d\transformed\firebase-auth-24.0.1\AndroidManifest.xml:39:17-78
+	android:name
+		ADDED from [com.google.firebase:firebase-auth:24.0.1] C:\Users\USER\.gradle\caches\8.9\transforms\20bb9e6011638d7ae135b3ff8d5fc90d\transformed\firebase-auth-24.0.1\AndroidManifest.xml:39:27-75
+data
+ADDED from [com.google.firebase:firebase-auth:24.0.1] C:\Users\USER\.gradle\caches\8.9\transforms\20bb9e6011638d7ae135b3ff8d5fc90d\transformed\firebase-auth-24.0.1\AndroidManifest.xml:41:17-44:51
+	android:path
+		ADDED from [com.google.firebase:firebase-auth:24.0.1] C:\Users\USER\.gradle\caches\8.9\transforms\20bb9e6011638d7ae135b3ff8d5fc90d\transformed\firebase-auth-24.0.1\AndroidManifest.xml:43:21-37
+	android:host
+		ADDED from [com.google.firebase:firebase-auth:24.0.1] C:\Users\USER\.gradle\caches\8.9\transforms\20bb9e6011638d7ae135b3ff8d5fc90d\transformed\firebase-auth-24.0.1\AndroidManifest.xml:42:21-49
+	android:scheme
+		ADDED from [com.google.firebase:firebase-auth:24.0.1] C:\Users\USER\.gradle\caches\8.9\transforms\20bb9e6011638d7ae135b3ff8d5fc90d\transformed\firebase-auth-24.0.1\AndroidManifest.xml:44:21-48
+activity#com.google.firebase.auth.internal.RecaptchaActivity
+ADDED from [com.google.firebase:firebase-auth:24.0.1] C:\Users\USER\.gradle\caches\8.9\transforms\20bb9e6011638d7ae135b3ff8d5fc90d\transformed\firebase-auth-24.0.1\AndroidManifest.xml:47:9-64:20
+	android:excludeFromRecents
+		ADDED from [com.google.firebase:firebase-auth:24.0.1] C:\Users\USER\.gradle\caches\8.9\transforms\20bb9e6011638d7ae135b3ff8d5fc90d\transformed\firebase-auth-24.0.1\AndroidManifest.xml:49:13-46
+	android:launchMode
+		ADDED from [com.google.firebase:firebase-auth:24.0.1] C:\Users\USER\.gradle\caches\8.9\transforms\20bb9e6011638d7ae135b3ff8d5fc90d\transformed\firebase-auth-24.0.1\AndroidManifest.xml:51:13-44
+	android:exported
+		ADDED from [com.google.firebase:firebase-auth:24.0.1] C:\Users\USER\.gradle\caches\8.9\transforms\20bb9e6011638d7ae135b3ff8d5fc90d\transformed\firebase-auth-24.0.1\AndroidManifest.xml:50:13-36
+	android:theme
+		ADDED from [com.google.firebase:firebase-auth:24.0.1] C:\Users\USER\.gradle\caches\8.9\transforms\20bb9e6011638d7ae135b3ff8d5fc90d\transformed\firebase-auth-24.0.1\AndroidManifest.xml:52:13-72
+	android:name
+		ADDED from [com.google.firebase:firebase-auth:24.0.1] C:\Users\USER\.gradle\caches\8.9\transforms\20bb9e6011638d7ae135b3ff8d5fc90d\transformed\firebase-auth-24.0.1\AndroidManifest.xml:48:13-79
+intent-filter#action:name:android.intent.action.VIEW+category:name:android.intent.category.BROWSABLE+category:name:android.intent.category.DEFAULT+data:host:firebase.auth+data:path:/+data:scheme:recaptcha
+ADDED from [com.google.firebase:firebase-auth:24.0.1] C:\Users\USER\.gradle\caches\8.9\transforms\20bb9e6011638d7ae135b3ff8d5fc90d\transformed\firebase-auth-24.0.1\AndroidManifest.xml:53:13-63:29
+service#com.google.firebase.components.ComponentDiscoveryService
+ADDED from [com.google.firebase:firebase-auth:24.0.1] C:\Users\USER\.gradle\caches\8.9\transforms\20bb9e6011638d7ae135b3ff8d5fc90d\transformed\firebase-auth-24.0.1\AndroidManifest.xml:66:9-72:19
+MERGED from [com.google.firebase:firebase-firestore:26.0.2] C:\Users\USER\.gradle\caches\8.9\transforms\b6cf324254f21053e58eeca5ea9858d7\transformed\firebase-firestore-26.0.2\AndroidManifest.xml:14:9-23:19
+MERGED from [com.google.firebase:firebase-firestore:26.0.2] C:\Users\USER\.gradle\caches\8.9\transforms\b6cf324254f21053e58eeca5ea9858d7\transformed\firebase-firestore-26.0.2\AndroidManifest.xml:14:9-23:19
+MERGED from [com.google.firebase:firebase-common:22.0.1] C:\Users\USER\.gradle\caches\8.9\transforms\e982497b8cfef3c059371f67dc925f85\transformed\firebase-common-22.0.1\AndroidManifest.xml:30:9-38:19
+MERGED from [com.google.firebase:firebase-common:22.0.1] C:\Users\USER\.gradle\caches\8.9\transforms\e982497b8cfef3c059371f67dc925f85\transformed\firebase-common-22.0.1\AndroidManifest.xml:30:9-38:19
+	android:exported
+		ADDED from [com.google.firebase:firebase-auth:24.0.1] C:\Users\USER\.gradle\caches\8.9\transforms\20bb9e6011638d7ae135b3ff8d5fc90d\transformed\firebase-auth-24.0.1\AndroidManifest.xml:68:13-37
+	tools:targetApi
+		ADDED from [com.google.firebase:firebase-common:22.0.1] C:\Users\USER\.gradle\caches\8.9\transforms\e982497b8cfef3c059371f67dc925f85\transformed\firebase-common-22.0.1\AndroidManifest.xml:34:13-32
+	android:directBootAware
+		ADDED from [com.google.firebase:firebase-common:22.0.1] C:\Users\USER\.gradle\caches\8.9\transforms\e982497b8cfef3c059371f67dc925f85\transformed\firebase-common-22.0.1\AndroidManifest.xml:32:13-43
+	android:name
+		ADDED from [com.google.firebase:firebase-auth:24.0.1] C:\Users\USER\.gradle\caches\8.9\transforms\20bb9e6011638d7ae135b3ff8d5fc90d\transformed\firebase-auth-24.0.1\AndroidManifest.xml:67:13-84
+meta-data#com.google.firebase.components:com.google.firebase.auth.FirebaseAuthRegistrar
+ADDED from [com.google.firebase:firebase-auth:24.0.1] C:\Users\USER\.gradle\caches\8.9\transforms\20bb9e6011638d7ae135b3ff8d5fc90d\transformed\firebase-auth-24.0.1\AndroidManifest.xml:69:13-71:85
+	android:value
+		ADDED from [com.google.firebase:firebase-auth:24.0.1] C:\Users\USER\.gradle\caches\8.9\transforms\20bb9e6011638d7ae135b3ff8d5fc90d\transformed\firebase-auth-24.0.1\AndroidManifest.xml:71:17-82
+	android:name
+		ADDED from [com.google.firebase:firebase-auth:24.0.1] C:\Users\USER\.gradle\caches\8.9\transforms\20bb9e6011638d7ae135b3ff8d5fc90d\transformed\firebase-auth-24.0.1\AndroidManifest.xml:70:17-109
+meta-data#com.google.firebase.components:com.google.firebase.firestore.FirebaseFirestoreKtxRegistrar
+ADDED from [com.google.firebase:firebase-firestore:26.0.2] C:\Users\USER\.gradle\caches\8.9\transforms\b6cf324254f21053e58eeca5ea9858d7\transformed\firebase-firestore-26.0.2\AndroidManifest.xml:17:13-19:85
+	android:value
+		ADDED from [com.google.firebase:firebase-firestore:26.0.2] C:\Users\USER\.gradle\caches\8.9\transforms\b6cf324254f21053e58eeca5ea9858d7\transformed\firebase-firestore-26.0.2\AndroidManifest.xml:19:17-82
+	android:name
+		ADDED from [com.google.firebase:firebase-firestore:26.0.2] C:\Users\USER\.gradle\caches\8.9\transforms\b6cf324254f21053e58eeca5ea9858d7\transformed\firebase-firestore-26.0.2\AndroidManifest.xml:18:17-122
+meta-data#com.google.firebase.components:com.google.firebase.firestore.FirestoreRegistrar
+ADDED from [com.google.firebase:firebase-firestore:26.0.2] C:\Users\USER\.gradle\caches\8.9\transforms\b6cf324254f21053e58eeca5ea9858d7\transformed\firebase-firestore-26.0.2\AndroidManifest.xml:20:13-22:85
+	android:value
+		ADDED from [com.google.firebase:firebase-firestore:26.0.2] C:\Users\USER\.gradle\caches\8.9\transforms\b6cf324254f21053e58eeca5ea9858d7\transformed\firebase-firestore-26.0.2\AndroidManifest.xml:22:17-82
+	android:name
+		ADDED from [com.google.firebase:firebase-firestore:26.0.2] C:\Users\USER\.gradle\caches\8.9\transforms\b6cf324254f21053e58eeca5ea9858d7\transformed\firebase-firestore-26.0.2\AndroidManifest.xml:21:17-111
+provider#com.google.firebase.provider.FirebaseInitProvider
+ADDED from [com.google.firebase:firebase-common:22.0.1] C:\Users\USER\.gradle\caches\8.9\transforms\e982497b8cfef3c059371f67dc925f85\transformed\firebase-common-22.0.1\AndroidManifest.xml:23:9-28:39
+	android:authorities
+		ADDED from [com.google.firebase:firebase-common:22.0.1] C:\Users\USER\.gradle\caches\8.9\transforms\e982497b8cfef3c059371f67dc925f85\transformed\firebase-common-22.0.1\AndroidManifest.xml:25:13-72
+	android:exported
+		ADDED from [com.google.firebase:firebase-common:22.0.1] C:\Users\USER\.gradle\caches\8.9\transforms\e982497b8cfef3c059371f67dc925f85\transformed\firebase-common-22.0.1\AndroidManifest.xml:27:13-37
+	android:directBootAware
+		ADDED from [com.google.firebase:firebase-common:22.0.1] C:\Users\USER\.gradle\caches\8.9\transforms\e982497b8cfef3c059371f67dc925f85\transformed\firebase-common-22.0.1\AndroidManifest.xml:26:13-43
+	android:initOrder
+		ADDED from [com.google.firebase:firebase-common:22.0.1] C:\Users\USER\.gradle\caches\8.9\transforms\e982497b8cfef3c059371f67dc925f85\transformed\firebase-common-22.0.1\AndroidManifest.xml:28:13-36
+	android:name
+		ADDED from [com.google.firebase:firebase-common:22.0.1] C:\Users\USER\.gradle\caches\8.9\transforms\e982497b8cfef3c059371f67dc925f85\transformed\firebase-common-22.0.1\AndroidManifest.xml:24:13-77
+meta-data#com.google.firebase.components:com.google.firebase.FirebaseCommonKtxRegistrar
+ADDED from [com.google.firebase:firebase-common:22.0.1] C:\Users\USER\.gradle\caches\8.9\transforms\e982497b8cfef3c059371f67dc925f85\transformed\firebase-common-22.0.1\AndroidManifest.xml:35:13-37:85
+	android:value
+		ADDED from [com.google.firebase:firebase-common:22.0.1] C:\Users\USER\.gradle\caches\8.9\transforms\e982497b8cfef3c059371f67dc925f85\transformed\firebase-common-22.0.1\AndroidManifest.xml:37:17-82
+	android:name
+		ADDED from [com.google.firebase:firebase-common:22.0.1] C:\Users\USER\.gradle\caches\8.9\transforms\e982497b8cfef3c059371f67dc925f85\transformed\firebase-common-22.0.1\AndroidManifest.xml:36:17-109
+service#androidx.credentials.playservices.CredentialProviderMetadataHolder
+ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\USER\.gradle\caches\8.9\transforms\f6c5a11ce7f2c1492c55f44ce10fc360\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:24:9-32:19
+	android:enabled
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\USER\.gradle\caches\8.9\transforms\f6c5a11ce7f2c1492c55f44ce10fc360\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:26:13-35
+	android:exported
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\USER\.gradle\caches\8.9\transforms\f6c5a11ce7f2c1492c55f44ce10fc360\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:27:13-37
+	tools:ignore
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\USER\.gradle\caches\8.9\transforms\f6c5a11ce7f2c1492c55f44ce10fc360\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:28:13-60
+	android:name
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\USER\.gradle\caches\8.9\transforms\f6c5a11ce7f2c1492c55f44ce10fc360\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:25:13-94
+meta-data#androidx.credentials.CREDENTIAL_PROVIDER_KEY
+ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\USER\.gradle\caches\8.9\transforms\f6c5a11ce7f2c1492c55f44ce10fc360\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:29:13-31:104
+	android:value
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\USER\.gradle\caches\8.9\transforms\f6c5a11ce7f2c1492c55f44ce10fc360\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:31:17-101
+	android:name
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\USER\.gradle\caches\8.9\transforms\f6c5a11ce7f2c1492c55f44ce10fc360\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:30:17-76
+activity#androidx.credentials.playservices.HiddenActivity
+ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\USER\.gradle\caches\8.9\transforms\f6c5a11ce7f2c1492c55f44ce10fc360\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:34:9-41:20
+	android:fitsSystemWindows
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\USER\.gradle\caches\8.9\transforms\f6c5a11ce7f2c1492c55f44ce10fc360\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:39:13-45
+	android:enabled
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\USER\.gradle\caches\8.9\transforms\f6c5a11ce7f2c1492c55f44ce10fc360\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\USER\.gradle\caches\8.9\transforms\f6c5a11ce7f2c1492c55f44ce10fc360\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:38:13-37
+	android:configChanges
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\USER\.gradle\caches\8.9\transforms\f6c5a11ce7f2c1492c55f44ce10fc360\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:36:13-87
+	android:theme
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\USER\.gradle\caches\8.9\transforms\f6c5a11ce7f2c1492c55f44ce10fc360\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:40:13-48
+	android:name
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\USER\.gradle\caches\8.9\transforms\f6c5a11ce7f2c1492c55f44ce10fc360\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:35:13-76
+activity#com.google.android.gms.auth.api.signin.internal.SignInHubActivity
+ADDED from [com.google.android.gms:play-services-auth:20.7.0] C:\Users\USER\.gradle\caches\8.9\transforms\6be1dd79274aa4e61140954ca4cd8a30\transformed\play-services-auth-20.7.0\AndroidManifest.xml:23:9-27:75
+	android:excludeFromRecents
+		ADDED from [com.google.android.gms:play-services-auth:20.7.0] C:\Users\USER\.gradle\caches\8.9\transforms\6be1dd79274aa4e61140954ca4cd8a30\transformed\play-services-auth-20.7.0\AndroidManifest.xml:25:13-46
+	android:exported
+		ADDED from [com.google.android.gms:play-services-auth:20.7.0] C:\Users\USER\.gradle\caches\8.9\transforms\6be1dd79274aa4e61140954ca4cd8a30\transformed\play-services-auth-20.7.0\AndroidManifest.xml:26:13-37
+	android:theme
+		ADDED from [com.google.android.gms:play-services-auth:20.7.0] C:\Users\USER\.gradle\caches\8.9\transforms\6be1dd79274aa4e61140954ca4cd8a30\transformed\play-services-auth-20.7.0\AndroidManifest.xml:27:13-72
+	android:name
+		ADDED from [com.google.android.gms:play-services-auth:20.7.0] C:\Users\USER\.gradle\caches\8.9\transforms\6be1dd79274aa4e61140954ca4cd8a30\transformed\play-services-auth-20.7.0\AndroidManifest.xml:24:13-93
+service#com.google.android.gms.auth.api.signin.RevocationBoundService
+ADDED from [com.google.android.gms:play-services-auth:20.7.0] C:\Users\USER\.gradle\caches\8.9\transforms\6be1dd79274aa4e61140954ca4cd8a30\transformed\play-services-auth-20.7.0\AndroidManifest.xml:33:9-37:51
+	android:exported
+		ADDED from [com.google.android.gms:play-services-auth:20.7.0] C:\Users\USER\.gradle\caches\8.9\transforms\6be1dd79274aa4e61140954ca4cd8a30\transformed\play-services-auth-20.7.0\AndroidManifest.xml:35:13-36
+	android:visibleToInstantApps
+		ADDED from [com.google.android.gms:play-services-auth:20.7.0] C:\Users\USER\.gradle\caches\8.9\transforms\6be1dd79274aa4e61140954ca4cd8a30\transformed\play-services-auth-20.7.0\AndroidManifest.xml:37:13-48
+	android:permission
+		ADDED from [com.google.android.gms:play-services-auth:20.7.0] C:\Users\USER\.gradle\caches\8.9\transforms\6be1dd79274aa4e61140954ca4cd8a30\transformed\play-services-auth-20.7.0\AndroidManifest.xml:36:13-107
+	android:name
+		ADDED from [com.google.android.gms:play-services-auth:20.7.0] C:\Users\USER\.gradle\caches\8.9\transforms\6be1dd79274aa4e61140954ca4cd8a30\transformed\play-services-auth-20.7.0\AndroidManifest.xml:34:13-89
+uses-permission#com.google.android.providers.gsf.permission.READ_GSERVICES
+ADDED from [com.google.android.recaptcha:recaptcha:18.6.1] C:\Users\USER\.gradle\caches\8.9\transforms\0f2ffb36ab6f572f9ac50d3194b8b775\transformed\recaptcha-18.6.1\AndroidManifest.xml:9:5-98
+	android:name
+		ADDED from [com.google.android.recaptcha:recaptcha:18.6.1] C:\Users\USER\.gradle\caches\8.9\transforms\0f2ffb36ab6f572f9ac50d3194b8b775\transformed\recaptcha-18.6.1\AndroidManifest.xml:9:22-95
+activity#com.google.android.gms.common.api.GoogleApiActivity
+ADDED from [com.google.android.gms:play-services-base:18.1.0] C:\Users\USER\.gradle\caches\8.9\transforms\8eb20125b3466b5fb6054e49a5235e0b\transformed\play-services-base-18.1.0\AndroidManifest.xml:20:9-22:45
+	android:exported
+		ADDED from [com.google.android.gms:play-services-base:18.1.0] C:\Users\USER\.gradle\caches\8.9\transforms\8eb20125b3466b5fb6054e49a5235e0b\transformed\play-services-base-18.1.0\AndroidManifest.xml:22:19-43
+	android:theme
+		ADDED from [com.google.android.gms:play-services-base:18.1.0] C:\Users\USER\.gradle\caches\8.9\transforms\8eb20125b3466b5fb6054e49a5235e0b\transformed\play-services-base-18.1.0\AndroidManifest.xml:21:19-78
+	android:name
+		ADDED from [com.google.android.gms:play-services-base:18.1.0] C:\Users\USER\.gradle\caches\8.9\transforms\8eb20125b3466b5fb6054e49a5235e0b\transformed\play-services-base-18.1.0\AndroidManifest.xml:20:19-85
+meta-data#com.google.android.gms.version
+ADDED from [com.google.android.gms:play-services-basement:18.8.0] C:\Users\USER\.gradle\caches\8.9\transforms\052bc7b274bdf3b7057db8c38f7d58ed\transformed\play-services-basement-18.8.0\AndroidManifest.xml:21:9-23:69
+	android:value
+		ADDED from [com.google.android.gms:play-services-basement:18.8.0] C:\Users\USER\.gradle\caches\8.9\transforms\052bc7b274bdf3b7057db8c38f7d58ed\transformed\play-services-basement-18.8.0\AndroidManifest.xml:23:13-66
+	android:name
+		ADDED from [com.google.android.gms:play-services-basement:18.8.0] C:\Users\USER\.gradle\caches\8.9\transforms\052bc7b274bdf3b7057db8c38f7d58ed\transformed\play-services-basement-18.8.0\AndroidManifest.xml:22:13-58
+activity#com.google.android.play.core.common.PlayCoreDialogWrapperActivity
+ADDED from [com.google.android.play:core-common:2.0.3] C:\Users\USER\.gradle\caches\8.9\transforms\719b02b52c08f5bc4a9859291515093a\transformed\core-common-2.0.3\AndroidManifest.xml:14:9-18:65
+	android:stateNotNeeded
+		ADDED from [com.google.android.play:core-common:2.0.3] C:\Users\USER\.gradle\caches\8.9\transforms\719b02b52c08f5bc4a9859291515093a\transformed\core-common-2.0.3\AndroidManifest.xml:17:13-42
+	android:exported
+		ADDED from [com.google.android.play:core-common:2.0.3] C:\Users\USER\.gradle\caches\8.9\transforms\719b02b52c08f5bc4a9859291515093a\transformed\core-common-2.0.3\AndroidManifest.xml:16:13-37
+	android:theme
+		ADDED from [com.google.android.play:core-common:2.0.3] C:\Users\USER\.gradle\caches\8.9\transforms\719b02b52c08f5bc4a9859291515093a\transformed\core-common-2.0.3\AndroidManifest.xml:18:13-62
+	android:name
+		ADDED from [com.google.android.play:core-common:2.0.3] C:\Users\USER\.gradle\caches\8.9\transforms\719b02b52c08f5bc4a9859291515093a\transformed\core-common-2.0.3\AndroidManifest.xml:15:13-93

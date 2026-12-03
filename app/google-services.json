@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "103166475736",
+    "project_id": "paypocket-b3ca1",
+    "storage_bucket": "paypocket-b3ca1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:103166475736:android:6a5bae85cee4d84ac986ad",
+        "android_client_info": {
+          "package_name": "PayPocket.Android"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC5_w_DsPZEUi8cuR1IfJbqbIn7le1V5XY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
