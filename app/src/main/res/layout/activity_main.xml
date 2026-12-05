@@ -2,9 +2,12 @@
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     android:id="@+id/rootLayout" android:layout_width="match_parent" android:layout_height="match_parent"
     android:orientation="vertical" android:background="#F3F6FB">
-    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="20dp" android:background="#102A43">
-        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="PayPocket" android:textColor="#FFFFFF" android:textSize="25sp" android:textStyle="bold" />
-        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Your personal + shared money, together." android:textColor="#D9EAF7" android:textSize="13sp" />
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:padding="16dp" android:background="#102A43">
+        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="PayPocket" android:textColor="#FFFFFF" android:textSize="25sp" android:textStyle="bold" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Your personal + shared money, together." android:textColor="#D9EAF7" android:textSize="13sp" />
+        </LinearLayout>
+        <Button android:id="@+id/btnProfileTop" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Profile" android:textAllCaps="false" android:textColor="#FFFFFF" android:backgroundTint="#2563EB" />
     </LinearLayout>
     <HorizontalScrollView android:layout_width="match_parent" android:layout_height="wrap_content" android:fillViewport="true" android:background="#FFFFFF" android:scrollbars="none">
         <LinearLayout android:id="@+id/navBar" android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="horizontal" android:padding="6dp" />

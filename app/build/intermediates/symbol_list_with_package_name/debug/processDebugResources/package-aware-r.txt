@@ -144,6 +144,7 @@ id browser_actions_menu_item_icon
 id browser_actions_menu_item_text
 id browser_actions_menu_items
 id browser_actions_menu_view
+id btnProfileTop
 id chronometer
 id content
 id dark

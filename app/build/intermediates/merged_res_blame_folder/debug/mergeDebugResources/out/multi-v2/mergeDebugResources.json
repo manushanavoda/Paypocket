@@ -6709,25 +6709,6 @@
                     }
                 },
                 {
-                    "source": "D:\\PayPocket_Firebase_Gradle_Fixed\\PayPocket_Android_Studio_Project\\PayPocket\\app\\src\\main\\res\\values\\styles.xml",
-                    "from": {
-                        "startLines": "1",
-                        "startColumns": "4",
-                        "startOffsets": "16",
-                        "endLines": "8",
-                        "endColumns": "12",
-                        "endOffsets": "466"
-                    },
-                    "to": {
-                        "startLines": "123",
-                        "startColumns": "4",
-                        "startOffsets": "9240",
-                        "endLines": "130",
-                        "endColumns": "12",
-                        "endOffsets": "9690"
-                    }
-                },
-                {
                     "source": "C:\\Users\\USER\\.gradle\\caches\\8.9\\transforms\\86f24e2f650a8b486a8f11bd0f00ed49\\transformed\\browser-1.4.0\\res\\values\\values.xml",
                     "from": {
                         "startLines": "2,3,4,5,6,7,8,9,10,11",
@@ -6764,7 +6745,26 @@
                     }
                 },
                 {
-                    "source": "D:\\PayPocket_Firebase_Gradle_Fixed\\PayPocket_Android_Studio_Project\\PayPocket\\app\\build\\generated\\res\\processDebugGoogleServices\\values\\values.xml",
+                    "source": "D:\\PayPocket_Profile_Logout_Updated (1)\\PayPocket_Android_Studio_Project\\PayPocket\\app\\src\\main\\res\\values\\styles.xml",
+                    "from": {
+                        "startLines": "1",
+                        "startColumns": "4",
+                        "startOffsets": "16",
+                        "endLines": "8",
+                        "endColumns": "12",
+                        "endOffsets": "466"
+                    },
+                    "to": {
+                        "startLines": "123",
+                        "startColumns": "4",
+                        "startOffsets": "9240",
+                        "endLines": "130",
+                        "endColumns": "12",
+                        "endOffsets": "9690"
+                    }
+                },
+                {
+                    "source": "D:\\PayPocket_Profile_Logout_Updated (1)\\PayPocket_Android_Studio_Project\\PayPocket\\app\\build\\generated\\res\\processDebugGoogleServices\\values\\values.xml",
                     "from": {
                         "startLines": "2,3,4,5,6,7",
                         "startColumns": "4,4,4,4,4,4",

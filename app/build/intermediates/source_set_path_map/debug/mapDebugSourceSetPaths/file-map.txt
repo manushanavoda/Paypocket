@@ -11,11 +11,11 @@ com.example.paypocket.app-core-1.2.0-9 C:\Users\USER\.gradle\caches\8.9\transfor
 com.example.paypocket.app-firebase-common-22.0.1-10 C:\Users\USER\.gradle\caches\8.9\transforms\e982497b8cfef3c059371f67dc925f85\transformed\firebase-common-22.0.1\res
 com.example.paypocket.app-credentials-play-services-auth-1.2.0-rc01-11 C:\Users\USER\.gradle\caches\8.9\transforms\f6c5a11ce7f2c1492c55f44ce10fc360\transformed\credentials-play-services-auth-1.2.0-rc01\res
 com.example.paypocket.app-datastore-preferences-release-12 C:\Users\USER\.gradle\caches\8.9\transforms\fe24b87db3a552cf1ba86a0b2655d9e0\transformed\datastore-preferences-release\res
-com.example.paypocket.app-pngs-13 D:\PayPocket_Firebase_Gradle_Fixed\PayPocket_Android_Studio_Project\PayPocket\app\build\generated\res\pngs\debug
-com.example.paypocket.app-res-14 D:\PayPocket_Firebase_Gradle_Fixed\PayPocket_Android_Studio_Project\PayPocket\app\build\generated\res\processDebugGoogleServices
-com.example.paypocket.app-resValues-15 D:\PayPocket_Firebase_Gradle_Fixed\PayPocket_Android_Studio_Project\PayPocket\app\build\generated\res\resValues\debug
-com.example.paypocket.app-packageDebugResources-16 D:\PayPocket_Firebase_Gradle_Fixed\PayPocket_Android_Studio_Project\PayPocket\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
-com.example.paypocket.app-packageDebugResources-17 D:\PayPocket_Firebase_Gradle_Fixed\PayPocket_Android_Studio_Project\PayPocket\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
-com.example.paypocket.app-debug-18 D:\PayPocket_Firebase_Gradle_Fixed\PayPocket_Android_Studio_Project\PayPocket\app\build\intermediates\merged_res\debug\mergeDebugResources
-com.example.paypocket.app-debug-19 D:\PayPocket_Firebase_Gradle_Fixed\PayPocket_Android_Studio_Project\PayPocket\app\src\debug\res
-com.example.paypocket.app-main-20 D:\PayPocket_Firebase_Gradle_Fixed\PayPocket_Android_Studio_Project\PayPocket\app\src\main\res
+com.example.paypocket.app-pngs-13 D:\PayPocket_Profile_Logout_Updated (1)\PayPocket_Android_Studio_Project\PayPocket\app\build\generated\res\pngs\debug
+com.example.paypocket.app-res-14 D:\PayPocket_Profile_Logout_Updated (1)\PayPocket_Android_Studio_Project\PayPocket\app\build\generated\res\processDebugGoogleServices
+com.example.paypocket.app-resValues-15 D:\PayPocket_Profile_Logout_Updated (1)\PayPocket_Android_Studio_Project\PayPocket\app\build\generated\res\resValues\debug
+com.example.paypocket.app-packageDebugResources-16 D:\PayPocket_Profile_Logout_Updated (1)\PayPocket_Android_Studio_Project\PayPocket\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.example.paypocket.app-packageDebugResources-17 D:\PayPocket_Profile_Logout_Updated (1)\PayPocket_Android_Studio_Project\PayPocket\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.example.paypocket.app-debug-18 D:\PayPocket_Profile_Logout_Updated (1)\PayPocket_Android_Studio_Project\PayPocket\app\build\intermediates\merged_res\debug\mergeDebugResources
+com.example.paypocket.app-debug-19 D:\PayPocket_Profile_Logout_Updated (1)\PayPocket_Android_Studio_Project\PayPocket\app\src\debug\res
+com.example.paypocket.app-main-20 D:\PayPocket_Profile_Logout_Updated (1)\PayPocket_Android_Studio_Project\PayPocket\app\src\main\res

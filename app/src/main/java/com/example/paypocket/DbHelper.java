@@ -73,6 +73,23 @@ public class DbHelper extends SQLiteOpenHelper {
 
     public Cursor query(String sql, String... args) { return getReadableDatabase().rawQuery(sql, args); }
 
+
+    /** Clears device-side records after logout so another account cannot see them. */
+    public void clearLocalData() {
+        SQLiteDatabase db = getWritableDatabase();
+        db.beginTransaction();
+        try {
+            db.delete("splits", null, null);
+            db.delete("group_expenses", null, null);
+            db.delete("groups_tbl", null, null);
+            db.delete("budgets", null, null);
+            db.delete("transactions", null, null);
+            db.setTransactionSuccessful();
+        } finally {
+            db.endTransaction();
+        }
+    }
+
     /** Saves this signed-in user's complete local app data to their private Firestore document. */
     public void saveCloudSnapshot() {
         FirebaseUser user = FirebaseAuth.getInstance().getCurrentUser();

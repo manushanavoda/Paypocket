@@ -9,8 +9,8 @@
 9        android:targetSdkVersion="35" />
 10
 11    <uses-permission android:name="android.permission.INTERNET" />
-11-->D:\PayPocket_Firebase_Gradle_Fixed\PayPocket_Android_Studio_Project\PayPocket\app\src\main\AndroidManifest.xml:2:5-67
-11-->D:\PayPocket_Firebase_Gradle_Fixed\PayPocket_Android_Studio_Project\PayPocket\app\src\main\AndroidManifest.xml:2:22-64
+11-->D:\PayPocket_Profile_Logout_Updated (1)\PayPocket_Android_Studio_Project\PayPocket\app\src\main\AndroidManifest.xml:2:5-67
+11-->D:\PayPocket_Profile_Logout_Updated (1)\PayPocket_Android_Studio_Project\PayPocket\app\src\main\AndroidManifest.xml:2:22-64
 12    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
 12-->[com.google.firebase:firebase-auth:24.0.1] C:\Users\USER\.gradle\caches\8.9\transforms\20bb9e6011638d7ae135b3ff8d5fc90d\transformed\firebase-auth-24.0.1\AndroidManifest.xml:26:5-79
 12-->[com.google.firebase:firebase-auth:24.0.1] C:\Users\USER\.gradle\caches\8.9\transforms\20bb9e6011638d7ae135b3ff8d5fc90d\transformed\firebase-auth-24.0.1\AndroidManifest.xml:26:22-76
@@ -19,41 +19,41 @@
 13-->[com.google.android.recaptcha:recaptcha:18.6.1] C:\Users\USER\.gradle\caches\8.9\transforms\0f2ffb36ab6f572f9ac50d3194b8b775\transformed\recaptcha-18.6.1\AndroidManifest.xml:9:22-95
 14
 15    <application
-15-->D:\PayPocket_Firebase_Gradle_Fixed\PayPocket_Android_Studio_Project\PayPocket\app\src\main\AndroidManifest.xml:3:5-15:19
+15-->D:\PayPocket_Profile_Logout_Updated (1)\PayPocket_Android_Studio_Project\PayPocket\app\src\main\AndroidManifest.xml:3:5-15:19
 16        android:allowBackup="true"
-16-->D:\PayPocket_Firebase_Gradle_Fixed\PayPocket_Android_Studio_Project\PayPocket\app\src\main\AndroidManifest.xml:4:9-35
+16-->D:\PayPocket_Profile_Logout_Updated (1)\PayPocket_Android_Studio_Project\PayPocket\app\src\main\AndroidManifest.xml:4:9-35
 17        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
 17-->[androidx.core:core:1.2.0] C:\Users\USER\.gradle\caches\8.9\transforms\de5e6fc0d7675efa6ea2ea62d6a72a01\transformed\core-1.2.0\AndroidManifest.xml:24:18-86
 18        android:debuggable="true"
 19        android:extractNativeLibs="false"
 20        android:label="PayPocket"
-20-->D:\PayPocket_Firebase_Gradle_Fixed\PayPocket_Android_Studio_Project\PayPocket\app\src\main\AndroidManifest.xml:5:9-34
+20-->D:\PayPocket_Profile_Logout_Updated (1)\PayPocket_Android_Studio_Project\PayPocket\app\src\main\AndroidManifest.xml:5:9-34
 21        android:supportsRtl="true"
-21-->D:\PayPocket_Firebase_Gradle_Fixed\PayPocket_Android_Studio_Project\PayPocket\app\src\main\AndroidManifest.xml:7:9-35
+21-->D:\PayPocket_Profile_Logout_Updated (1)\PayPocket_Android_Studio_Project\PayPocket\app\src\main\AndroidManifest.xml:7:9-35
 22        android:testOnly="true"
 23        android:theme="@style/AppTheme" >
-23-->D:\PayPocket_Firebase_Gradle_Fixed\PayPocket_Android_Studio_Project\PayPocket\app\src\main\AndroidManifest.xml:6:9-40
+23-->D:\PayPocket_Profile_Logout_Updated (1)\PayPocket_Android_Studio_Project\PayPocket\app\src\main\AndroidManifest.xml:6:9-40
 24        <activity
-24-->D:\PayPocket_Firebase_Gradle_Fixed\PayPocket_Android_Studio_Project\PayPocket\app\src\main\AndroidManifest.xml:8:9-75
+24-->D:\PayPocket_Profile_Logout_Updated (1)\PayPocket_Android_Studio_Project\PayPocket\app\src\main\AndroidManifest.xml:8:9-75
 25            android:name="com.example.paypocket.MainActivity"
-25-->D:\PayPocket_Firebase_Gradle_Fixed\PayPocket_Android_Studio_Project\PayPocket\app\src\main\AndroidManifest.xml:8:19-47
+25-->D:\PayPocket_Profile_Logout_Updated (1)\PayPocket_Android_Studio_Project\PayPocket\app\src\main\AndroidManifest.xml:8:19-47
 26            android:exported="false" />
-26-->D:\PayPocket_Firebase_Gradle_Fixed\PayPocket_Android_Studio_Project\PayPocket\app\src\main\AndroidManifest.xml:8:48-72
+26-->D:\PayPocket_Profile_Logout_Updated (1)\PayPocket_Android_Studio_Project\PayPocket\app\src\main\AndroidManifest.xml:8:48-72
 27        <activity
-27-->D:\PayPocket_Firebase_Gradle_Fixed\PayPocket_Android_Studio_Project\PayPocket\app\src\main\AndroidManifest.xml:9:9-14:20
+27-->D:\PayPocket_Profile_Logout_Updated (1)\PayPocket_Android_Studio_Project\PayPocket\app\src\main\AndroidManifest.xml:9:9-14:20
 28            android:name="com.example.paypocket.AuthActivity"
-28-->D:\PayPocket_Firebase_Gradle_Fixed\PayPocket_Android_Studio_Project\PayPocket\app\src\main\AndroidManifest.xml:9:19-47
+28-->D:\PayPocket_Profile_Logout_Updated (1)\PayPocket_Android_Studio_Project\PayPocket\app\src\main\AndroidManifest.xml:9:19-47
 29            android:exported="true" >
-29-->D:\PayPocket_Firebase_Gradle_Fixed\PayPocket_Android_Studio_Project\PayPocket\app\src\main\AndroidManifest.xml:9:48-71
+29-->D:\PayPocket_Profile_Logout_Updated (1)\PayPocket_Android_Studio_Project\PayPocket\app\src\main\AndroidManifest.xml:9:48-71
 30            <intent-filter>
-30-->D:\PayPocket_Firebase_Gradle_Fixed\PayPocket_Android_Studio_Project\PayPocket\app\src\main\AndroidManifest.xml:10:13-13:29
+30-->D:\PayPocket_Profile_Logout_Updated (1)\PayPocket_Android_Studio_Project\PayPocket\app\src\main\AndroidManifest.xml:10:13-13:29
 31                <action android:name="android.intent.action.MAIN" />
-31-->D:\PayPocket_Firebase_Gradle_Fixed\PayPocket_Android_Studio_Project\PayPocket\app\src\main\AndroidManifest.xml:11:17-69
-31-->D:\PayPocket_Firebase_Gradle_Fixed\PayPocket_Android_Studio_Project\PayPocket\app\src\main\AndroidManifest.xml:11:25-66
+31-->D:\PayPocket_Profile_Logout_Updated (1)\PayPocket_Android_Studio_Project\PayPocket\app\src\main\AndroidManifest.xml:11:17-69
+31-->D:\PayPocket_Profile_Logout_Updated (1)\PayPocket_Android_Studio_Project\PayPocket\app\src\main\AndroidManifest.xml:11:25-66
 32
 33                <category android:name="android.intent.category.LAUNCHER" />
-33-->D:\PayPocket_Firebase_Gradle_Fixed\PayPocket_Android_Studio_Project\PayPocket\app\src\main\AndroidManifest.xml:12:17-77
-33-->D:\PayPocket_Firebase_Gradle_Fixed\PayPocket_Android_Studio_Project\PayPocket\app\src\main\AndroidManifest.xml:12:27-74
+33-->D:\PayPocket_Profile_Logout_Updated (1)\PayPocket_Android_Studio_Project\PayPocket\app\src\main\AndroidManifest.xml:12:17-77
+33-->D:\PayPocket_Profile_Logout_Updated (1)\PayPocket_Android_Studio_Project\PayPocket\app\src\main\AndroidManifest.xml:12:27-74
 34            </intent-filter>
 35        </activity>
 36        <activity

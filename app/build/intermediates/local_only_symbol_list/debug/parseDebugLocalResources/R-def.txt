@@ -1,5 +1,6 @@
 R_DEF: Internal format may change without notice
 local
+id btnProfileTop
 id content
 id navBar
 id rootLayout
